@@ -1,0 +1,17 @@
+Timestamp,Source File,Target Table,Rows Loaded,Status
+2026-08-06 10:19:18,customers.csv,customers,4,SUCCESS
+2026-08-06 10:19:18,products.csv,products,4,SUCCESS
+2026-08-06 10:19:18,orders.csv,orders,4,SUCCESS
+2026-08-06 10:19:18,payments.csv,payments,4,SUCCESS
+2026-08-06 11:33:10,customers.csv,customers,4,SUCCESS
+2026-08-06 11:33:10,products.csv,products,4,SUCCESS
+2026-08-06 11:33:10,orders.csv,orders,4,SUCCESS
+2026-08-06 11:33:10,payments.csv,payments,4,SUCCESS
+2026-08-06 11:37:55,customers.csv,customers,4,SUCCESS
+2026-08-06 11:37:56,products.csv,products,4,SUCCESS
+2026-08-06 11:37:56,orders.csv,orders,4,SUCCESS
+2026-08-06 11:37:56,payments.csv,payments,4,SUCCESS
+2026-11-26 21:25:40,customers.csv,customers,4,SUCCESS
+2026-11-26 21:25:40,products.csv,products,4,SUCCESS
+2026-11-26 21:25:40,orders.csv,orders,4,SUCCESS
+2026-11-26 21:25:40,payments.csv,payments,4,SUCCESS

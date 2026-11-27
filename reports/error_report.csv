@@ -1,0 +1,10 @@
+Error
+Customers : NULL values found.
+Customers : Duplicate Customer IDs.
+Customers : Invalid Email.
+Products : Negative Price.
+Products : Missing Product Name.
+Orders : Negative Quantity.
+Payments : Negative Amount.
+
+    

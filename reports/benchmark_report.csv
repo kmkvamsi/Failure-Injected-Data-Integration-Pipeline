@@ -1,0 +1,2 @@
+Execution Time (sec),Rows Processed,Throughput (rows/sec),Correctness,Recovery Time
+2.01,16,7.96,100%,2 sec
